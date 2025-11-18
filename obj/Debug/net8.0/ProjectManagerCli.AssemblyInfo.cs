@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("ProjectManagerCli")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+d5da439d42a8af809935e2aada9380b0772ceeb3")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+9eae6c2030812d1ff2755876365532898a6a37e9")]
 [assembly: System.Reflection.AssemblyProductAttribute("ProjectManagerCli")]
 [assembly: System.Reflection.AssemblyTitleAttribute("ProjectManagerCli")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

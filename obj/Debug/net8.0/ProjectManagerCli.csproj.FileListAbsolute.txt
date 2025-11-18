@@ -1,0 +1,15 @@
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.GeneratedMSBuildEditorConfig.editorconfig
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.AssemblyInfoInputs.cache
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.AssemblyInfo.cs
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.csproj.CoreCompileInputs.cache
+/home/leta/projects/ProjectManagerCli/bin/Debug/net8.0/ProjectManagerCli
+/home/leta/projects/ProjectManagerCli/bin/Debug/net8.0/ProjectManagerCli.deps.json
+/home/leta/projects/ProjectManagerCli/bin/Debug/net8.0/ProjectManagerCli.runtimeconfig.json
+/home/leta/projects/ProjectManagerCli/bin/Debug/net8.0/ProjectManagerCli.dll
+/home/leta/projects/ProjectManagerCli/bin/Debug/net8.0/ProjectManagerCli.pdb
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.dll
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/refint/ProjectManagerCli.dll
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.pdb
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.genruntimeconfig.cache
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ref/ProjectManagerCli.dll
+/home/leta/projects/ProjectManagerCli/obj/Debug/net8.0/ProjectManagerCli.sourcelink.json

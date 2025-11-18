@@ -1,3 +1,5 @@
+using System.Reflection.Metadata.Ecma335;
+
 public class ProjectService
 {
     private readonly List<Project> _projects = new List<Project>();
@@ -27,5 +29,23 @@ public class ProjectService
         var task = new TaskItem { Id = _nextTaskId++, Description = taskDescription, IsCompleted = false };
         project.Tasks.Add(task);
         return task;
+    }
+    
+    public bool MarkTaskAsComplete(int projectId, int taskId)
+    {
+        var project = GetProjectById(projectId);
+        if(project == null)
+        {
+            return false;
+        }
+        var task = project.Tasks.FirstOrDefault(t => t.Id == taskId);
+        
+        if(task == null)
+        {
+            return false;
+        }
+        task.IsCompleted = true;
+
+        return true;
     }
 }
